@@ -9,6 +9,10 @@
 3. 等助手读取编辑内容并提出修改，在编辑器差异视图逐段审阅。
 4. 采纳需要的部分，检查保存状态，再决定是否发布。
 
+![编辑器的真实差异与采纳入口](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/editor-review.jpg)
+
+图：合成文章的红删绿增差异，正文和建议分开呈现。
+
 助手提出修改不等于数据库已保存。冲突时重新读取并合并，不覆盖其他编辑的新版本。
 长差异内容在编辑区域滚动查看，不能只看第一屏就全部采纳。
 
@@ -20,4 +24,4 @@
 图库、生图和发布的完整操作步骤由博客维护：
 [写作与发布](https://github.com/BigLeopardCat/Saudade-Blog/wiki/Writing-and-Publishing)、
 [图库与生图](https://github.com/BigLeopardCat/Saudade-Blog/wiki/Gallery-and-Image-Generation)。
-编辑版本和保存边界见[宿主协作契约](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/docs/article-collaboration.md)。
+编辑版本和保存边界见[宿主协作契约](https://github.com/BigLeopardCat/Saudade-Blog/blob/cd2c54366d5ae97a30e14d7a2c384a22ae5ff3af/docs/article-collaboration.md)。

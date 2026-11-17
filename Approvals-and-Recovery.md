@@ -6,6 +6,10 @@
 
 > 准备一条公告，标题为“维护通知”，正文为“今晚进行例行维护”，先让我确认。
 
+![公告确认卡：核对标题、影响和正文后批准或取消](https://raw.githubusercontent.com/wiki/BigLeopardCat/saudade-blog-agent/assets/chat-confirmation.png)
+
+图：合成公告的确认状态，尚未执行。确认发布与取消按钮完整显示。
+
 读卡片中的对象、完整正文、影响范围和附带通知。准备成功只表示有提议，尚未写入。
 批量卡片逐项核对选择，不因模型说“完成”就跳过卡片审阅。
 
@@ -26,5 +30,5 @@
 取消可阻止尚未派发的操作或后续步骤，不能撤销已发生的业务效果。
 需要恢复业务状态时，先查询当前状态，再准备一个独立的纠正操作。
 
-原理和状态表以[身份与写入](https://github.com/BigLeopardCat/saudade-blog-agent/blob/0c031d2c8e4f4606bcd411038957145be30c0468/docs/identity-and-permissions.md)为准；
-故障处理见[排障](https://github.com/BigLeopardCat/saudade-blog-agent/blob/0c031d2c8e4f4606bcd411038957145be30c0468/docs/troubleshooting.md)。
+原理和状态表以[身份与写入](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/identity-and-permissions.md)为准；
+故障处理见[排障](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/troubleshooting.md)。

@@ -1,7 +1,7 @@
 # 从一条请求开始读代码
 
 目标是解释真实行为和故障边界，不是背出每个文件。先按
-[代码导读](https://github.com/BigLeopardCat/saudade-blog-agent/blob/0c031d2c8e4f4606bcd411038957145be30c0468/docs/code-reading.md)打开入口。
+[代码导读](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/code-reading.md)打开入口。
 
 ## 练习一：一次文章问答
 
@@ -20,5 +20,5 @@
 追踪 Conversation、Task、HTTP Request 和 checkpoint 的关系。
 回答：补充收到何时生效？暂停和断连有何区别？为什么接续不能重置任务预算？
 
-用[trace 排障步骤](https://github.com/BigLeopardCat/saudade-blog-agent/blob/0c031d2c8e4f4606bcd411038957145be30c0468/docs/troubleshooting.md)核对理解，
+用[trace 排障步骤](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/troubleshooting.md)核对理解，
 并找到对应行为测试。练习不读取生产用户内容、不调用付费模型，也不对生产执行写入。
