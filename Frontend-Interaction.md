@@ -45,4 +45,4 @@ Enter 发送，Shift+Enter 换行；中文输入法选字回车不发送。
 
 确认卡读清对象、正文、数量、期限和影响再批准；关闭展示不等于服务端取消。
 计划和任务提示从持久状态投影，倒计时不是已经执行的证明；结果回报在来源会话查看。
-完整协议见[聊天流](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/chat-stream-protocol.md)。
+完整协议见[聊天流](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/chat-stream-protocol.md)。

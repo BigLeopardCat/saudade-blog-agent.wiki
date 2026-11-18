@@ -30,9 +30,9 @@
 目标到时变化可能导致冲突或跳过，这是保护，不能让后台模型随意扩大权限。
 
 当前支持有限的文章公开条件等待，需明确截止时间；通用条件写入授权与任意跨领域组合仍不是已实现能力。
-创建前核对[调度支持范围](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/scheduling.md)，
+创建前核对[调度支持范围](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/scheduling.md)，
 不要把未来 ADR 设计当作现有功能。后台未执行或未回报时按
-[排障](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/troubleshooting.md)检查。
+[排障](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/troubleshooting.md)检查。
 
 ## 在界面管理计划与结果
 

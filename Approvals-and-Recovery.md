@@ -30,5 +30,5 @@
 取消可阻止尚未派发的操作或后续步骤，不能撤销已发生的业务效果。
 需要恢复业务状态时，先查询当前状态，再准备一个独立的纠正操作。
 
-原理和状态表以[身份与写入](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/identity-and-permissions.md)为准；
-故障处理见[排障](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/troubleshooting.md)。
+原理和状态表以[身份与写入](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/identity-and-permissions.md)为准；
+故障处理见[排障](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/troubleshooting.md)。

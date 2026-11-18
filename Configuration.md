@@ -61,7 +61,7 @@ Agent 不持有 JWT_SECRET、BLOG_DELEGATION_SECRET 或设备签名密钥。
 DSN 的用户名、密码、主机和库名必须对应真实安装，密码中的保留字符需按连接串规则编码。
 
 Compose 安装器准备独立 Agent 库，不需要再导入博客业务 SQL。
-独立安装的建库步骤见[生产部署](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/deployment.md)。
+独立安装的建库步骤见[生产部署](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/deployment.md)。
 未配置持久状态时，不要认为暂停、确认和恢复已经完整可用。
 
 启用计划需 SCHEDULING_ENABLED=true、独立 Worker 和有限委托。SCHEDULING_DSN 空时按实现沿用 checkpoint 配置，
@@ -80,12 +80,12 @@ Compose 安装器准备独立 Agent 库，不需要再导入博客业务 SQL。
 | trace | TRACE_DIR | 私有状态目录，可含用户内容，不能当公开图片目录 |
 
 先保持 embedding、混合向量检索和设备关闭，验证基本聊天后再按
-[配置导航](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/configuration.md)启用。
+[配置导航](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/configuration.md)启用。
 不开向量服务仍有词法检索；RAG 只索引公开文章，不能用管理员凭据扩充私有语料。
 
 ## 6. 启动和验证
 
-开发环境按[本地起步](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/getting-started.md)
+开发环境按[本地起步](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/getting-started.md)
 安装锁定依赖，再运行：
 
 尚无 uv 时先按[官方安装步骤](https://docs.astral.sh/uv/getting-started/installation/)安装，
@@ -103,4 +103,4 @@ ready 检查必要配置而不调用模型，不证明全部业务与外部接�
 
 最后在博客依次验证：公开文章查询 → 给出真实来源 → 管理员准备一张卡 → 取消 → 暂停与继续 → 可选提醒。
 先用测试数据，核对真实结果；403、无正文和未知写入的处理见
-[排障](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/troubleshooting.md)。
+[排障](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/troubleshooting.md)。

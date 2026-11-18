@@ -22,8 +22,8 @@ Agent 是接在博客中的任务助手，能读取真实来源、调用工具�
 截图来自真实组件的隔离浏览器场景，使用合成账号、示例域名与占位图片，不是生产后台或真实生图质量证明。
 每张图放在对应步骤旁；先看图下说明，再按自己的账号和版本操作。配置密钥不会出现在截图中。
 
-版本化的接口、配置和运维规范见[仓库文档](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/README.md)，
-开发阅读见[代码导读](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/code-reading.md)。
+版本化的接口、配置和运维规范见[仓库文档](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/README.md)，
+开发阅读见[代码导读](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/code-reading.md)。
 另一仓的职责和教程见[配套 Wiki](https://github.com/BigLeopardCat/Saudade-Blog/wiki)。
 
 教程源稿在 docs/wiki 中随源码 PR 维护；源码与截图可能先于应用部署，不能据此推断站点已经升级。

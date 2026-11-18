@@ -9,5 +9,5 @@
 - [标题正文、摘要、封面与发布协作](https://github.com/BigLeopardCat/saudade-blog-agent/wiki/Writing-with-the-Agent)
 - [提醒、报告、定时写入与结果回报](https://github.com/BigLeopardCat/saudade-blog-agent/wiki/Background-Tasks)
 - [从一条真实请求读懂实现](https://github.com/BigLeopardCat/saudade-blog-agent/wiki/Reading-the-Code)
-- [仓库规范](https://github.com/BigLeopardCat/saudade-blog-agent/blob/f303bab10c2fdca684846de5c3008a76be4cd4f1/docs/README.md)
+- [仓库规范](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/README.md)
 - [配套 Wiki](https://github.com/BigLeopardCat/Saudade-Blog/wiki)
