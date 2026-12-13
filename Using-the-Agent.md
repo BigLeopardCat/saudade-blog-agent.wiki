@@ -16,7 +16,7 @@
 全文总结与查找局部证据采用不同读取模式。长文可能需要额外读取和内部汇总，耗时也会增加。
 看到读取失败、版本变化或预算不足时，应先处理未完成状态，不将已读片段当作全文结论。
 总结是派生材料，重要细节回到原文核对。具体覆盖契约见
-[RAG](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/rag-design.md)。
+[RAG](https://github.com/BigLeopardCat/saudade-blog-agent/blob/main/docs/rag-design.md)。
 
 ## 操作窗口与任务
 
@@ -28,4 +28,4 @@
 需要停下来时使用暂停；持久暂停后用继续入口接续原任务。图片在任务暂停或结束后添加。
 断连不保证任务继续完成，也不证明外部请求已经停止。
 
-完整交互以[组件契约](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/frontend/CHAT-UI.md)为准。
+完整交互以[组件契约](https://github.com/BigLeopardCat/saudade-blog-agent/blob/main/frontend/CHAT-UI.md)为准。

@@ -2,7 +2,7 @@
 
 ## 从输入框开始
 
-![聊天初始窗口，包含功能入口与输入框](https://raw.githubusercontent.com/wiki/BigLeopardCat/saudade-blog-agent/assets/chat-start.png)
+![聊天初始窗口，包含功能入口与输入框](assets/chat-start.png)
 
 图中是合成数据的真实组件。三个起始入口只会填入草稿，编辑后发送才请求服务。
 Enter 发送，Shift+Enter 换行；中文输入法选字回车不发送。
@@ -35,7 +35,7 @@ Enter 发送，Shift+Enter 换行；中文输入法选字回车不发送。
 执行时有草稿可发送文字补充，不会另起第二条聊天流；图片等任务暂停或结束再添加。
 界面区分“已接收”和“已生效”，模型/工具正在调用时不能立即抢占。
 
-![任务暂停，保留继续任务与编辑入口](https://raw.githubusercontent.com/wiki/BigLeopardCat/saudade-blog-agent/assets/chat-paused.png)
+![任务暂停，保留继续任务与编辑入口](assets/chat-paused.png)
 
 暂停后使用「继续任务」接续保存的任务，也可按卡片入口编辑或重发。
 继续沿用原任务预算与事实；重发是另一种动作，遇到未知写入先核实，不能用重发强制重复执行。
@@ -45,4 +45,4 @@ Enter 发送，Shift+Enter 换行；中文输入法选字回车不发送。
 
 确认卡读清对象、正文、数量、期限和影响再批准；关闭展示不等于服务端取消。
 计划和任务提示从持久状态投影，倒计时不是已经执行的证明；结果回报在来源会话查看。
-完整协议见[聊天流](https://github.com/BigLeopardCat/saudade-blog-agent/blob/5d7122832ab8b6629d72cc4ca641c824d91b2673/docs/chat-stream-protocol.md)。
+完整协议见[聊天流](https://github.com/BigLeopardCat/saudade-blog-agent/blob/main/docs/chat-stream-protocol.md)。
